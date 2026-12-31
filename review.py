@@ -169,7 +169,7 @@ class Review:
         self.loading=self.installing=self.setup_shown=False
         self.setup_panel=self.render_setup=None
         self.environment=('','正在检测…')
-        self.w=w; w.title('Word 审阅 v1.6.0   ·   Word / WPS')
+        self.w=w; w.title('Word 审阅 v1.6.1   ·   Word / WPS')
         icon=Path(getattr(sys,'_MEIPASS',Path(__file__).resolve().parent))/'Word 审阅.ico'
         if icon.is_file():w.iconbitmap(default=str(icon))
         w.tk.call('tk','scaling',min(1.55,w.winfo_fpixels('1i')/72))
@@ -182,7 +182,7 @@ class Review:
         self.pipe=queue.Queue();self.busy=False;self.handle=0;self.app='';self.path='';self.threads={};self.tids=[];self.snap=None;self.folders=[];self.stage='';self.check=[];self.entries=[];self.desc=[];self.labels=[];self.closing=False
         self.watch=None;self.seen=set();self.follow=True;self.version=0;self.reply=None;self.count_busy=False;self.count_last=0;self.link_checks={};self.citation_pending=None;self.citation_retry_at=0
         head=self.row(INK,0)
-        self.label(head,'Word 审阅   /   自动处理  v1.6.0',15,'white',True).pack(side='left',padx=16,pady=10)
+        self.label(head,'Word 审阅   /   自动处理  v1.6.1',15,'white',True).pack(side='left',padx=16,pady=10)
         self.pin=tk.BooleanVar(value=True)
         tk.Checkbutton(head,text='置顶',variable=self.pin,command=lambda:w.attributes('-topmost',self.pin.get()),bg=INK,fg='white',activebackground=INK,activeforeground='white',selectcolor=INK).pack(side='right',padx=12)
         bar=self.row()
@@ -1017,7 +1017,7 @@ if __name__=='__main__':
     ct.windll.user32.SetProcessDPIAware()
     mutex=ct.windll.kernel32.CreateMutexW(None,False,'Local\\WordReview_Desktop')
     if ct.windll.kernel32.GetLastError()==183:
-        prior=gui.FindWindow(None,'Word 审阅 v1.6.0   ·   Word / WPS') or gui.FindWindow(None,'Word 审阅 v1.5   ·   Word / WPS')
+        prior=gui.FindWindow(None,'Word 审阅 v1.6.1   ·   Word / WPS') or gui.FindWindow(None,'Word 审阅 v1.5   ·   Word / WPS')
         if prior:
             # A newly deployed build takes over the single desktop slot. Ask the
             # previous window to close normally so its current operation can
