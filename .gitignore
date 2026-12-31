@@ -1,0 +1,26 @@
+# Only reviewed software files at the root belong in this repository.
+/*
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/使用说明.md
+!/Word 审阅.ico
+!/requirements-build.txt
+!/release.py
+!/privacy_check.py
+!/test_privacy.py
+!/发布到GitHub.cmd
+!/review.py
+!/automatic.py
+!/bridge.py
+!/citation_audit.py
+!/citation_fields.py
+!/desktop_queue.py
+!/test_citation_policy.py
+!/test_changes.py
+!/test_queue.py
+!/test_session_paths.py
+!/test_visible_span.py
+!/runtime_config.py
+!/test_runtime_config.py
